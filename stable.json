@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "2.1.3",
+  "version": "2.1.4",
   "channel": "stable",
-  "released": "2026-11-23T10:55:50.799Z",
-  "notes": "Forge 2.1.3: vlastní scénář (My script) se teď namluví přesně tak, jak ho napíšeš. Forge v něm nemění ani slovo, jen k němu najde obrázky.",
+  "released": "2026-11-23T12:11:41.622Z",
+  "notes": "Forge 2.1.4: rychlejší 3D. Počítač, který to zvládne, staví 3D karty a sety ve dvou Blenderech naráz (u nás 1,4× rychleji), a během stavby 3D se teď hýbe ukazatel průběhu i s odhadem času, takže render už nevypadá zaseknutý.",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.1.3-win32-x64.tgz",
-      "size": 79379564,
-      "sha256": "9553a7a3a3c107cac636b45c374a7770720bff49c16d8e69227a6d62f07f7ea0",
+      "file": "forge-2.1.4-win32-x64.tgz",
+      "size": 79379939,
+      "sha256": "06e761f06b7c3d480c5a4e87fe6c2e502e17fb3408eca4f050b2770bff09df74",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.3/forge-2.1.3-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.4/forge-2.1.4-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "e738737ee2fb850ba15c46ea1a8d29cccc0c1a7b44b15518b407a80d56333807"
+          "sha256": "7c90ff87aae19a0bd57b88430eaee03dc417d60b2314908f4e1f0291920fadb7"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.3/forge-2.1.3-win32-x64.tgz.002",
-          "size": 32193644,
-          "sha256": "6f232d571c3fe49fd29c170f7d7af1fbe1ca0269f01c1aaeeaee8adb9365779a"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.4/forge-2.1.4-win32-x64.tgz.002",
+          "size": 32194019,
+          "sha256": "fc52e4bc2710c6e0014d0863c51803b2fee7123ddf8de14a437fef563d1f4355"
         }
       ]
     }
   },
-  "signature": "TRNqx3MtdO4S0LruvBCCdT9QPpnAQ+Xb5TUYNm6y+PYQfMwYALzKGv9lcc5DaIFVuVEYAHLg8XDCK3B3WuB2Cw=="
+  "signature": "5c1ppHnNtGNC+1x/EsVOnwQCBBej46SfwQWaBCyCb00EXnHXhmENh5EpKoFG7XOgdLjvk6ovQrNWfipoYixMBA=="
 }
