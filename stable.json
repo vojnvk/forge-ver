@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "2.1.2",
+  "version": "2.1.3",
   "channel": "stable",
-  "released": "2026-11-18T11:42:00.076Z",
-  "notes": "Forge 2.1.2: opravené přerenderování. Editor už u některých filmů neukazuje pořád „Re-render změn“ i po vyrenderování; vlastní záběr, který se k obrázku nehodí, se vynechá jednou provždy a render je rychlejší.",
+  "released": "2026-11-23T10:55:50.799Z",
+  "notes": "Forge 2.1.3: vlastní scénář (My script) se teď namluví přesně tak, jak ho napíšeš. Forge v něm nemění ani slovo, jen k němu najde obrázky.",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.1.2-win32-x64.tgz",
-      "size": 79378778,
-      "sha256": "204951af542af316e8ed5404a3ba6cb85a897dfaa94d0fbebbd060a9ddd7e3f2",
+      "file": "forge-2.1.3-win32-x64.tgz",
+      "size": 79379564,
+      "sha256": "9553a7a3a3c107cac636b45c374a7770720bff49c16d8e69227a6d62f07f7ea0",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.2/forge-2.1.2-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.3/forge-2.1.3-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "6fd0bdc794921a5c87e314cf93048168958a0c3f798ad1c0edaa48590c22cb69"
+          "sha256": "e738737ee2fb850ba15c46ea1a8d29cccc0c1a7b44b15518b407a80d56333807"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.2/forge-2.1.2-win32-x64.tgz.002",
-          "size": 32192858,
-          "sha256": "9deff6cb20622e2100150b45da1c964cde175300e01adfccab734d9be654b7cb"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.3/forge-2.1.3-win32-x64.tgz.002",
+          "size": 32193644,
+          "sha256": "6f232d571c3fe49fd29c170f7d7af1fbe1ca0269f01c1aaeeaee8adb9365779a"
         }
       ]
     }
   },
-  "signature": "aYylHw9jGXEd2VmC0ZfX3azujO/q0+uS/PZSJl6RXLpEeGYytxnl4SLJ2UV8XAOSbnnnnkFpEKmXykMqTnvUAg=="
+  "signature": "TRNqx3MtdO4S0LruvBCCdT9QPpnAQ+Xb5TUYNm6y+PYQfMwYALzKGv9lcc5DaIFVuVEYAHLg8XDCK3B3WuB2Cw=="
 }
