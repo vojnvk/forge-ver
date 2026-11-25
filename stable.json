@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "2.1.4",
+  "version": "2.1.5",
   "channel": "stable",
-  "released": "2026-11-23T12:11:41.622Z",
-  "notes": "Forge 2.1.4: rychlejší 3D. Počítač, který to zvládne, staví 3D karty a sety ve dvou Blenderech naráz (u nás 1,4× rychleji), a během stavby 3D se teď hýbe ukazatel průběhu i s odhadem času, takže render už nevypadá zaseknutý.",
+  "released": "2026-11-25T00:43:03.660Z",
+  "notes": "Forge 2.1.5: lepší překlad videí. Původní titulky ve videu se teď rozmažou jen tam a jen tehdy, kde opravdu jsou, i když skáčou po obrazovce (třeba v Minecraft Shorts). Žádný tmavý pruh přes celou šířku a herní lišty nebo loga zůstanou ostré.",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.1.4-win32-x64.tgz",
-      "size": 79379939,
-      "sha256": "06e761f06b7c3d480c5a4e87fe6c2e502e17fb3408eca4f050b2770bff09df74",
+      "file": "forge-2.1.5-win32-x64.tgz",
+      "size": 79380863,
+      "sha256": "fa99649925715532066a5890888302c6fe58da0295df80ffb48d253fe8c3545d",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.4/forge-2.1.4-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.5/forge-2.1.5-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "7c90ff87aae19a0bd57b88430eaee03dc417d60b2314908f4e1f0291920fadb7"
+          "sha256": "92c1ad222a3526d781ac08945fba8b64d6e735303a52fd6b98c7ad739403e151"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.4/forge-2.1.4-win32-x64.tgz.002",
-          "size": 32194019,
-          "sha256": "fc52e4bc2710c6e0014d0863c51803b2fee7123ddf8de14a437fef563d1f4355"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.5/forge-2.1.5-win32-x64.tgz.002",
+          "size": 32194943,
+          "sha256": "041bc5fbb53bb84d0fee3c0b2a6446d759061a746cc1819eae03691beec43c28"
         }
       ]
     }
   },
-  "signature": "5c1ppHnNtGNC+1x/EsVOnwQCBBej46SfwQWaBCyCb00EXnHXhmENh5EpKoFG7XOgdLjvk6ovQrNWfipoYixMBA=="
+  "signature": "wMCAUlmLdjxJ+D+ZBdQxaZvHcT8M54HaSHpg0ZumORQpAcoDNqYMQ4yQWgEbPPasUISRZ/BQ6X+8obHWWc7iDw=="
 }
