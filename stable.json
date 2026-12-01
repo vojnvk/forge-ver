@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "2.1.5",
+  "version": "2.1.6",
   "channel": "stable",
-  "released": "2026-11-25T00:43:03.660Z",
-  "notes": "Forge 2.1.5: lepší překlad videí. Původní titulky ve videu se teď rozmažou jen tam a jen tehdy, kde opravdu jsou, i když skáčou po obrazovce (třeba v Minecraft Shorts). Žádný tmavý pruh přes celou šířku a herní lišty nebo loga zůstanou ostré.",
+  "released": "2026-12-01T13:53:47.508Z",
+  "notes": "Forge 2.1.6: když je na disku poškozený soubor (klip, kousek filmu, zvuk), Forge ho pozná a vyrobí nebo stáhne znovu, místo aby render spadl na chybě ffmpegu. A hláška teď řekne, který soubor je vadný.",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.1.5-win32-x64.tgz",
-      "size": 79380863,
-      "sha256": "fa99649925715532066a5890888302c6fe58da0295df80ffb48d253fe8c3545d",
+      "file": "forge-2.1.6-win32-x64.tgz",
+      "size": 79380324,
+      "sha256": "fb8329662fb07f82b6634163ae094a6403e9f00367f86046c86262ba280c140e",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.5/forge-2.1.5-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.6/forge-2.1.6-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "92c1ad222a3526d781ac08945fba8b64d6e735303a52fd6b98c7ad739403e151"
+          "sha256": "5e8518225cf31f7997bf08a1f231471e6a8bada1adfdd1e4f5c706441ae018d8"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.5/forge-2.1.5-win32-x64.tgz.002",
-          "size": 32194943,
-          "sha256": "041bc5fbb53bb84d0fee3c0b2a6446d759061a746cc1819eae03691beec43c28"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.6/forge-2.1.6-win32-x64.tgz.002",
+          "size": 32194404,
+          "sha256": "6ff122a4942173eb620607fcfcaeb0e67b77bacf9223497529dc984106e7a764"
         }
       ]
     }
   },
-  "signature": "wMCAUlmLdjxJ+D+ZBdQxaZvHcT8M54HaSHpg0ZumORQpAcoDNqYMQ4yQWgEbPPasUISRZ/BQ6X+8obHWWc7iDw=="
+  "signature": "RubKSqIJcDe9duDUXKM1nXznxAUtWx3v0Vd/V0QAzbj/ijHVPAXiEAdr0e1Yru15nCbAU/PujG8ouEHtqlPtAg=="
 }
