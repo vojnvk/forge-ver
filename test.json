@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "2.1.0-test.1",
+  "version": "2.1.7-test.1",
   "channel": "test",
-  "released": "2026-11-17T12:56:20.477Z",
-  "notes": "Testovací verze 2.1.0 (jen testovací kanál).",
+  "released": "2026-12-01T13:48:36.335Z",
+  "notes": "Zkouska podpisu",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.1.0-test.1-win32-x64.tgz",
-      "size": 79327247,
-      "sha256": "8b9eeeaee7ab4fb80121677533b5317c44a30121e924e1a77ffa1d258bef452c",
+      "file": "forge-2.1.7-test.1-win32-x64.tgz",
+      "size": 79380358,
+      "sha256": "3cfacf5c0e155a60560c5c408b11bb613b27e95200944dfa129a545e36bc8ac7",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.0-test.1/forge-2.1.0-test.1-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.7-test.1/forge-2.1.7-test.1-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "73decce7b26243863bdc2bbbcf9617ea2dbd554b97081ac9aaebfe1d5d7be7b5"
+          "sha256": "90ade0a957d4c252a7239e6f39736e2c5794fdaeddf2b03b6c2a2f62ae2e2392"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.0-test.1/forge-2.1.0-test.1-win32-x64.tgz.002",
-          "size": 32141327,
-          "sha256": "899f7632d427bae053f5f1f82f39e2cc0c82386389908adc0ad359cb7769acbf"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.7-test.1/forge-2.1.7-test.1-win32-x64.tgz.002",
+          "size": 32194438,
+          "sha256": "ced20c68df11a079ee0ce1a8f0a18a83479afe42de7eb20ede6a08e381f0ef58"
         }
       ]
     }
   },
-  "signature": "CTVa+f5h2FAWqNLSCkLO1Ef/Ly/QQpaDG2MKgV48kJtgDiBDo3ErP9KoRMythPPIlyxGMj7REmSctSYZopdGAg=="
+  "signature": "LBVB5F8lwN+LS2EJ/esYBZZv68g+Klp+qH/ffuvK9lSSIkq2DoNHhPw+2o53gd3lyVtVar176qAtzpNugMY2Bw=="
 }
