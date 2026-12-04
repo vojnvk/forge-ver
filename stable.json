@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "2.1.7",
+  "version": "2.1.8",
   "channel": "stable",
-  "released": "2026-12-02T10:36:50.409Z",
-  "notes": "Forge 2.1.7: přeložený Short teď nikdy nepřesáhne 2:58, takže ho YouTube nebere jako dlouhé video. Když je překlad delší, celé video se zrychlí, a kdyby to nestačilo, konec se uřízne za poslední celou větou.",
+  "released": "2026-12-04T10:46:11.407Z",
+  "notes": "Forge 2.1.8: překlad zase stáhne videa z YouTube. YouTube začal stahování odmítat hláškou „Sign in to confirm you're not a bot“; Forge teď používá jiný přehrávač YouTube a nejnovější yt-dlp, takže Shorts přijdou v plné kvalitě i se zvukem.",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.1.7-win32-x64.tgz",
-      "size": 79380896,
-      "sha256": "688f037ec218f75ac2444e8939c090f74ba32d1fedb381c345025c803382a7aa",
+      "file": "forge-2.1.8-win32-x64.tgz",
+      "size": 85158000,
+      "sha256": "ae700f784c9e5a7d5b5b9365d54f0631ab0016e930b849efba0469aaf47acd01",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.7/forge-2.1.7-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.8/forge-2.1.8-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "0e9a70f470395ead726f1d04e2bbd6f92047fc80576bafa4e49b4b3611c5c9a0"
+          "sha256": "d51841e98c3022435aad978c80d8ebfefb251174a80fc4b162d0ddffdbb6d508"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.7/forge-2.1.7-win32-x64.tgz.002",
-          "size": 32194976,
-          "sha256": "25a1b2ff28f16f3b62fac4543ff9366918d4270dd520c82298db433ed2fbc26b"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.8/forge-2.1.8-win32-x64.tgz.002",
+          "size": 37972080,
+          "sha256": "bda5e4a53f57e9ed79c146ccaa6e1c3755db7b5866d4248048a1f9c92d13b339"
         }
       ]
     }
   },
-  "signature": "f868iqWUuUz4xbHvStVRw78x4jai42aV30YaDiG40Bk535FwpHS2Iywmlq9a4Bx4s6NjcEYPZQcB1G8pYY2zDA=="
+  "signature": "WlwgtwzxmsYitsIUsrMYySLyTSKCOSMJlVa6uHsdSzgHTrKjC1nXJy1C7pAOHtorIB3xo1XAM+Omz/h3N1wTAQ=="
 }
