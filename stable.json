@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "2.1.8",
+  "version": "2.1.9",
   "channel": "stable",
-  "released": "2026-12-04T10:46:11.407Z",
-  "notes": "Forge 2.1.8: překlad zase stáhne videa z YouTube. YouTube začal stahování odmítat hláškou „Sign in to confirm you're not a bot“; Forge teď používá jiný přehrávač YouTube a nejnovější yt-dlp, takže Shorts přijdou v plné kvalitě i se zvukem.",
+  "released": "2026-12-05T19:21:35.150Z",
+  "notes": "Forge 2.1.9: dlouhé filmy se zase vyrenderují (padaly na „Cannot allocate memory“ při mixu zvuku) a když PC opravdu dojde paměť, render to zkusí znovu pomaleji místo chyby. V překladech si teď můžeš u Shorts zaškrtnout jen ty, které chceš, a uložit je najednou do jedné složky.",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.1.8-win32-x64.tgz",
-      "size": 85158000,
-      "sha256": "ae700f784c9e5a7d5b5b9365d54f0631ab0016e930b849efba0469aaf47acd01",
+      "file": "forge-2.1.9-win32-x64.tgz",
+      "size": 85159007,
+      "sha256": "48a655485006e96cfc35abe4bd8bd5c6711dba73ebe0c69a28b5f627a72ed37c",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.8/forge-2.1.8-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.9/forge-2.1.9-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "d51841e98c3022435aad978c80d8ebfefb251174a80fc4b162d0ddffdbb6d508"
+          "sha256": "55b093943f8bc4da4b7e3830f143ff8a75e247254222f2e4fabd00fbe2b539d3"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.8/forge-2.1.8-win32-x64.tgz.002",
-          "size": 37972080,
-          "sha256": "bda5e4a53f57e9ed79c146ccaa6e1c3755db7b5866d4248048a1f9c92d13b339"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.9/forge-2.1.9-win32-x64.tgz.002",
+          "size": 37973087,
+          "sha256": "bf765650b1ddeff905613bfb3b9ffe103d48686f3809c8c782e45932996c0775"
         }
       ]
     }
   },
-  "signature": "WlwgtwzxmsYitsIUsrMYySLyTSKCOSMJlVa6uHsdSzgHTrKjC1nXJy1C7pAOHtorIB3xo1XAM+Omz/h3N1wTAQ=="
+  "signature": "RSIITuSGC2VJK93sZjuS2LSVVCxSJZzdp93YtXM/cYoO0HRa7CYlbPBjXgRlW2bPnb7pETlVfwj2rsWnZTsJDA=="
 }
