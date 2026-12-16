@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "2.3.0",
+  "version": "2.3.1",
   "channel": "stable",
-  "released": "2026-12-16T21:35:46.832Z",
-  "notes": "New Film → Look → Directed: 44 styles for 16:9 films. Auto matches the script and visuals. Classic looks remain available.\nEditor → … → Re-render with style: make a new cut with your existing narration. Export first to keep the previous MP4.\nSettings → About → Check for updates: check immediately without restarting.",
+  "released": "2026-12-16T23:20:34.192Z",
+  "notes": "New Film and Channels now build a first-minute mystery around three leads, raise the stakes every 3-4 minutes and save the main answer for the final 15%.\nGenerated scripts check source notes, timing and viewer-facing endings after channel edits. Remaining issues appear in the job log. Pasted scripts stay unchanged.",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.3.0-win32-x64.tgz",
-      "size": 92167447,
-      "sha256": "014eddadfdd2cbe63a5a5becc5765d6025fed13f5cd27488cb65973a922fc1e7",
+      "file": "forge-2.3.1-win32-x64.tgz",
+      "size": 92171214,
+      "sha256": "5d3703ce110f78a1390edd7aac26d7f05f68acba1383d6c576f23ac5467cf06f",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.3.0/forge-2.3.0-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.3.1/forge-2.3.1-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "c489bc3ca990fe2abbd25ae011dd3d58bf8a2d4c9dc5c5bcefb788a68cc74804"
+          "sha256": "b20b8e6cd237db9da1532b33d5159a73922ac1344290a19d4ffcddf189777ae2"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.3.0/forge-2.3.0-win32-x64.tgz.002",
-          "size": 44981527,
-          "sha256": "e01d74fee9e7326be803c1c5097ee3bc6fe9fcc1cf035bcf481cfff8eda266b0"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.3.1/forge-2.3.1-win32-x64.tgz.002",
+          "size": 44985294,
+          "sha256": "da2603adf957dcd2b43cb69f648b381f1f7b5d1cfb31972a822580c6c4f0cd2e"
         }
       ]
     }
   },
-  "signature": "AGDduCrdStPXPM71xIyc8gg556NCrDSkSrgHHTRot29Pc8cJolDok+SJPT1QsPKEBOEH10vCXFiTh0EKy/9KBg=="
+  "signature": "7eFIrQdWks3WPbW/Ppx5sFb1YKJsT0CgSUUqUGUHwP95DVaFFHC0SdGDTuejjE+jP7woMs5rYOU5s4kvFk9uCw=="
 }
