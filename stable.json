@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "2.2.1",
+  "version": "2.3.0",
   "channel": "stable",
-  "released": "2026-12-16T19:22:29.766Z",
-  "notes": "Oprava chyby EPERM při kontrole duplicitních záběrů na Windows. Po aktualizaci otevřete Queue a u neúspěšného filmu zvolte Retry.",
+  "released": "2026-12-16T21:35:46.832Z",
+  "notes": "New Film → Look → Directed: 44 styles for 16:9 films. Auto matches the script and visuals. Classic looks remain available.\nEditor → … → Re-render with style: make a new cut with your existing narration. Export first to keep the previous MP4.\nSettings → About → Check for updates: check immediately without restarting.",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.2.1-win32-x64.tgz",
-      "size": 91753897,
-      "sha256": "a5e772fe1f026ba902e817cea0cfa456eb96a6962e015fced4b9b0b58a87cb3b",
+      "file": "forge-2.3.0-win32-x64.tgz",
+      "size": 92167447,
+      "sha256": "014eddadfdd2cbe63a5a5becc5765d6025fed13f5cd27488cb65973a922fc1e7",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.2.1/forge-2.2.1-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.3.0/forge-2.3.0-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "9c9c6e87b23d04b7b036c8d9570323170793cf7feb9c0a024c833f559d660bdf"
+          "sha256": "c489bc3ca990fe2abbd25ae011dd3d58bf8a2d4c9dc5c5bcefb788a68cc74804"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.2.1/forge-2.2.1-win32-x64.tgz.002",
-          "size": 44567977,
-          "sha256": "1d39735226fc09971944920fd86d2fea8a5ecb99c7cba478819722c2802e17dd"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.3.0/forge-2.3.0-win32-x64.tgz.002",
+          "size": 44981527,
+          "sha256": "e01d74fee9e7326be803c1c5097ee3bc6fe9fcc1cf035bcf481cfff8eda266b0"
         }
       ]
     }
   },
-  "signature": "ee3zJlBfO6pqX5WFJQdzNRXw5oJMurphLW0PuCW6HMZgg0FTJEitdemWIAWdPY7WkXvA41Xr3lzcPydKAwtfDQ=="
+  "signature": "AGDduCrdStPXPM71xIyc8gg556NCrDSkSrgHHTRot29Pc8cJolDok+SJPT1QsPKEBOEH10vCXFiTh0EKy/9KBg=="
 }
