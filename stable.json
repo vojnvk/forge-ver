@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "2.1.9",
+  "version": "2.2.0",
   "channel": "stable",
-  "released": "2026-12-05T19:21:35.150Z",
-  "notes": "Forge 2.1.9: dlouhé filmy se zase vyrenderují (padaly na „Cannot allocate memory“ při mixu zvuku) a když PC opravdu dojde paměť, render to zkusí znovu pomaleji místo chyby. V překladech si teď můžeš u Shorts zaškrtnout jen ty, které chceš, a uložit je najednou do jedné složky.",
+  "released": "2026-12-16T15:30:32.605Z",
+  "notes": "Forge 2.2.0 přináší úpravy automatického střihu, sjednocené popisky, diagramy a přechody mezi grafikou a záběry. V Channels můžete vybrat předlohu kanálu a porovnat výkony jeho videí. U připravených nahrávek lze vybrat styl, pojmenovat střih a otevřít výsledek v knihovně a editoru.",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.1.9-win32-x64.tgz",
-      "size": 85159007,
-      "sha256": "48a655485006e96cfc35abe4bd8bd5c6711dba73ebe0c69a28b5f627a72ed37c",
+      "file": "forge-2.2.0-win32-x64.tgz",
+      "size": 91753482,
+      "sha256": "d72d36666a4c65c9821ecbb0503ad13e2750ac6767c5dc788c6dd92dc17dfb00",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.9/forge-2.1.9-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.2.0/forge-2.2.0-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "55b093943f8bc4da4b7e3830f143ff8a75e247254222f2e4fabd00fbe2b539d3"
+          "sha256": "da9d825eaa35f6f9bd6f9888b839598cd2f78fa519230683bb75bf2040df1b08"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.9/forge-2.1.9-win32-x64.tgz.002",
-          "size": 37973087,
-          "sha256": "bf765650b1ddeff905613bfb3b9ffe103d48686f3809c8c782e45932996c0775"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.2.0/forge-2.2.0-win32-x64.tgz.002",
+          "size": 44567562,
+          "sha256": "ef7b962bfa9b1d300fdfa72cbe78c4e8b2b9a762841d655e5052ac452e8910f1"
         }
       ]
     }
   },
-  "signature": "RSIITuSGC2VJK93sZjuS2LSVVCxSJZzdp93YtXM/cYoO0HRa7CYlbPBjXgRlW2bPnb7pETlVfwj2rsWnZTsJDA=="
+  "signature": "2TQBCQYQ0SzBVrdW42fMYv4pfbt5S12RXna12hXyVJ8WiMTvp8r0clzEFcErZwYiu7MRRYeJucmq42aCONJ1AA=="
 }
