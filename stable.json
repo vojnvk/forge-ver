@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "2.2.0",
+  "version": "2.2.1",
   "channel": "stable",
-  "released": "2026-12-16T15:30:32.605Z",
-  "notes": "Forge 2.2.0 přináší úpravy automatického střihu, sjednocené popisky, diagramy a přechody mezi grafikou a záběry. V Channels můžete vybrat předlohu kanálu a porovnat výkony jeho videí. U připravených nahrávek lze vybrat styl, pojmenovat střih a otevřít výsledek v knihovně a editoru.",
+  "released": "2026-12-16T19:22:29.766Z",
+  "notes": "Oprava chyby EPERM při kontrole duplicitních záběrů na Windows. Po aktualizaci otevřete Queue a u neúspěšného filmu zvolte Retry.",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.2.0-win32-x64.tgz",
-      "size": 91753482,
-      "sha256": "d72d36666a4c65c9821ecbb0503ad13e2750ac6767c5dc788c6dd92dc17dfb00",
+      "file": "forge-2.2.1-win32-x64.tgz",
+      "size": 91753897,
+      "sha256": "a5e772fe1f026ba902e817cea0cfa456eb96a6962e015fced4b9b0b58a87cb3b",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.2.0/forge-2.2.0-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.2.1/forge-2.2.1-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "da9d825eaa35f6f9bd6f9888b839598cd2f78fa519230683bb75bf2040df1b08"
+          "sha256": "9c9c6e87b23d04b7b036c8d9570323170793cf7feb9c0a024c833f559d660bdf"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.2.0/forge-2.2.0-win32-x64.tgz.002",
-          "size": 44567562,
-          "sha256": "ef7b962bfa9b1d300fdfa72cbe78c4e8b2b9a762841d655e5052ac452e8910f1"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.2.1/forge-2.2.1-win32-x64.tgz.002",
+          "size": 44567977,
+          "sha256": "1d39735226fc09971944920fd86d2fea8a5ecb99c7cba478819722c2802e17dd"
         }
       ]
     }
   },
-  "signature": "2TQBCQYQ0SzBVrdW42fMYv4pfbt5S12RXna12hXyVJ8WiMTvp8r0clzEFcErZwYiu7MRRYeJucmq42aCONJ1AA=="
+  "signature": "ee3zJlBfO6pqX5WFJQdzNRXw5oJMurphLW0PuCW6HMZgg0FTJEitdemWIAWdPY7WkXvA41Xr3lzcPydKAwtfDQ=="
 }
