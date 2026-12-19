@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "2.1.7-test.1",
+  "version": "2.3.2",
   "channel": "test",
-  "released": "2026-12-01T13:48:36.335Z",
-  "notes": "Zkouska podpisu",
+  "released": "2026-12-19T21:23:42.577Z",
+  "notes": "Po aktualizaci se přihlas účtem Forge a v Settings → AI se jednou přihlas do Claude Code nebo Codexu. Forge používá vlastní instalace těchto nástrojů a přihlášení si ukládá odděleně.\n\n- Channels nově měří strukturu a rytmus referenčního kanálu. Se zapnutou Script DNA se těmito pravidly řídí i scénář.\n- U hotového filmu můžeš vedle videa stáhnout přehled zdrojů použitých obrázků.\n- V New Film → Voice můžeš zapnout Natural narration · Beta. Česká kontrola výslovnosti a případné opravy spotřebují další kredity AI33.\n- Po přihlášení bez aktivního plánu můžeš přehrávat a exportovat své hotové filmy. S aktivním plánem Free můžeš vytvořit až tři filmy měsíčně, každý do deseti minut.",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.1.7-test.1-win32-x64.tgz",
-      "size": 79380358,
-      "sha256": "3cfacf5c0e155a60560c5c408b11bb613b27e95200944dfa129a545e36bc8ac7",
+      "file": "forge-2.3.2-win32-x64.tgz",
+      "size": 93802716,
+      "sha256": "d32a28f50bf3d10306b6baaa32aa759e0d00ca9d66d29e331eb2518123bfe7b6",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.7-test.1/forge-2.1.7-test.1-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.3.2/forge-2.3.2-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "90ade0a957d4c252a7239e6f39736e2c5794fdaeddf2b03b6c2a2f62ae2e2392"
+          "sha256": "cf71ea7c942d998b3e2ec15538b45e31996c73b3e02bae01f7c7a667887d66f2"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.1.7-test.1/forge-2.1.7-test.1-win32-x64.tgz.002",
-          "size": 32194438,
-          "sha256": "ced20c68df11a079ee0ce1a8f0a18a83479afe42de7eb20ede6a08e381f0ef58"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.3.2/forge-2.3.2-win32-x64.tgz.002",
+          "size": 46616796,
+          "sha256": "939a4a4df79a95b707e792b02f702f35b181caabc68f421634df23d16c2e8c3d"
         }
       ]
     }
   },
-  "signature": "LBVB5F8lwN+LS2EJ/esYBZZv68g+Klp+qH/ffuvK9lSSIkq2DoNHhPw+2o53gd3lyVtVar176qAtzpNugMY2Bw=="
+  "signature": "ukNMkwa8dkUxITQDROKMRxTH30ujjsA924xr/lQkMWc1J8MD6rCS/Tbu8HDWdHObd2h+o+6kdKMyxwH2P2B8BQ=="
 }
