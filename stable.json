@@ -1,28 +1,28 @@
 {
   "schema": 1,
-  "version": "2.3.1",
+  "version": "2.3.2",
   "channel": "stable",
-  "released": "2026-12-16T23:20:34.192Z",
-  "notes": "New Film and Channels now build a first-minute mystery around three leads, raise the stakes every 3-4 minutes and save the main answer for the final 15%.\nGenerated scripts check source notes, timing and viewer-facing endings after channel edits. Remaining issues appear in the job log. Pasted scripts stay unchanged.",
+  "released": "2026-12-19T21:33:00.296Z",
+  "notes": "Po aktualizaci se přihlas účtem Forge a v Settings → AI se jednou přihlas do Claude Code nebo Codexu. Forge používá vlastní instalace těchto nástrojů a přihlášení si ukládá odděleně.\n\n- Channels nově měří strukturu a rytmus referenčního kanálu. Se zapnutou Script DNA se těmito pravidly řídí i scénář.\n- U hotového filmu můžeš vedle videa stáhnout přehled zdrojů použitých obrázků.\n- V New Film → Voice můžeš zapnout Natural narration · Beta. Česká kontrola výslovnosti a případné opravy spotřebují další kredity AI33.\n- Po přihlášení bez aktivního plánu můžeš přehrávat a exportovat své hotové filmy. S aktivním plánem Free můžeš vytvořit až tři filmy měsíčně, každý do deseti minut.",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.3.1-win32-x64.tgz",
-      "size": 92171214,
-      "sha256": "5d3703ce110f78a1390edd7aac26d7f05f68acba1383d6c576f23ac5467cf06f",
+      "file": "forge-2.3.2-win32-x64.tgz",
+      "size": 93802700,
+      "sha256": "d07035c02eb5034bc5296628df8f0fda0bfa5b79c7b8d78abd2660ab149d22af",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.3.1/forge-2.3.1-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-stable-2.3.2/forge-2.3.2-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "b20b8e6cd237db9da1532b33d5159a73922ac1344290a19d4ffcddf189777ae2"
+          "sha256": "c927537fcb010cc9205b22328d1b0c1d022060aac43cefb6fd6b9bec608a2b1e"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-2.3.1/forge-2.3.1-win32-x64.tgz.002",
-          "size": 44985294,
-          "sha256": "da2603adf957dcd2b43cb69f648b381f1f7b5d1cfb31972a822580c6c4f0cd2e"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-stable-2.3.2/forge-2.3.2-win32-x64.tgz.002",
+          "size": 46616780,
+          "sha256": "47601a3ef9beb1092937f2c00c948ce2476a5c3e07b01624ee1ef3f04e87d877"
         }
       ]
     }
   },
-  "signature": "7eFIrQdWks3WPbW/Ppx5sFb1YKJsT0CgSUUqUGUHwP95DVaFFHC0SdGDTuejjE+jP7woMs5rYOU5s4kvFk9uCw=="
+  "signature": "w+1mWuA8ZbVZVXAi8WMMkg+rv8UGdDH/CTAfgUOT/nCqdyh1rY6zJl7YzxN7U4sNdaJq213zKcYi7vFOEe5QCA=="
 }
