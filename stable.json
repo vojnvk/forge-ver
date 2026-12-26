@@ -1,28 +1,33 @@
 {
   "schema": 1,
-  "version": "2.3.2",
+  "version": "2.3.4",
   "channel": "stable",
-  "released": "2026-12-19T21:33:00.296Z",
-  "notes": "Po aktualizaci se přihlas účtem Forge a v Settings → AI se jednou přihlas do Claude Code nebo Codexu. Forge používá vlastní instalace těchto nástrojů a přihlášení si ukládá odděleně.\n\n- Channels nově měří strukturu a rytmus referenčního kanálu. Se zapnutou Script DNA se těmito pravidly řídí i scénář.\n- U hotového filmu můžeš vedle videa stáhnout přehled zdrojů použitých obrázků.\n- V New Film → Voice můžeš zapnout Natural narration · Beta. Česká kontrola výslovnosti a případné opravy spotřebují další kredity AI33.\n- Po přihlášení bez aktivního plánu můžeš přehrávat a exportovat své hotové filmy. S aktivním plánem Free můžeš vytvořit až tři filmy měsíčně, každý do deseti minut.",
+  "released": "2026-12-26T11:37:31.785Z",
+  "notes": "Forge v delších videích mění úhel při návratu ke stejnému předmětu. Přesněji váže archivní fotografie na vyprávění a upozorní na dlouhé úseky s obecným pozadím. Po aktualizaci se přihlas účtem Forge a v Settings → AI se jednou přihlas do Claude Code nebo Codexu.",
   "packs": {
     "win32-x64": {
       "shell": "electron-44",
-      "file": "forge-2.3.2-win32-x64.tgz",
-      "size": 93802700,
-      "sha256": "d07035c02eb5034bc5296628df8f0fda0bfa5b79c7b8d78abd2660ab149d22af",
+      "file": "forge-2.3.4-win32-x64.tgz",
+      "size": 95125161,
+      "sha256": "78890781d76c715f680c7f19e2a1e3418c7d3158a05a379c2ced3598bdf7cc4f",
       "parts": [
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-stable-2.3.2/forge-2.3.2-win32-x64.tgz.001",
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-stable-2.3.4/forge-2.3.4-win32-x64.tgz.001",
           "size": 47185920,
-          "sha256": "c927537fcb010cc9205b22328d1b0c1d022060aac43cefb6fd6b9bec608a2b1e"
+          "sha256": "0cf72caa78c3a436fad48357e0b3069d376acbddf88a61d06357edd6a10e87bf"
         },
         {
-          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-stable-2.3.2/forge-2.3.2-win32-x64.tgz.002",
-          "size": 46616780,
-          "sha256": "47601a3ef9beb1092937f2c00c948ce2476a5c3e07b01624ee1ef3f04e87d877"
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-stable-2.3.4/forge-2.3.4-win32-x64.tgz.002",
+          "size": 47185920,
+          "sha256": "d4b1d91e94ac7941f294e9829c0a63c0f285eba97c6765be110e4ef225e16de2"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/vojnvk/forge-ver/pack-stable-2.3.4/forge-2.3.4-win32-x64.tgz.003",
+          "size": 753321,
+          "sha256": "dbd720fa6cc589a16f0ebcd993994252b0e2da85f65cc7c09fd99a723c316c33"
         }
       ]
     }
   },
-  "signature": "w+1mWuA8ZbVZVXAi8WMMkg+rv8UGdDH/CTAfgUOT/nCqdyh1rY6zJl7YzxN7U4sNdaJq213zKcYi7vFOEe5QCA=="
+  "signature": "lflxpIc2FgLa+F27SsV+zhxDTADOO5KzRx74QRVNMSqyp5+svVuDKnq3In4ffsjUbC9V3yhacTT0MRpl/nkkAA=="
 }
